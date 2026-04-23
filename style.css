@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5efe6;
+    color: #2f1e16;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 30px;
+    background: linear-gradient(to right, #3e2723, #83655b);
+    color: white;
+    flex-wrap: wrap;
+}
+
+.logo{
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img{
+    height: 90px;
+    width: auto;
+}
+
+.nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.nav a:hover{
+    color: #f1d2a9;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 30px;
+    background: linear-gradient(to right, #f3e0cf, #d7b899);
+    flex-wrap: wrap;
+}
+
+.hero-texto{
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-texto h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-texto p{
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.hero-img{
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-img img{
+    width: 100%;
+    max-width: 450px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn{
+    display: inline-block;
+    background-color: #4e342e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 17px;
+}
+
+.btn:hover{
+    background-color: #6d4c41;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.beneficios{
+    padding: 50px 30px;
+    background: linear-gradient(to right, #e6ccb2, #ddb892);
+}
+
+.beneficios-contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-beneficio{
+    flex: 1 1 250px;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card-beneficio h3{
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card-beneficio p{
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.productos{
+    padding: 50px 30px;
+    background: linear-gradient(to right, #c8a27a, #b08968);
+}
+
+.productos-contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-producto{
+    flex: 1 1 280px;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card-producto img{
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card-producto h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card-producto p{
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.cta{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+    padding: 60px 30px;
+    background: linear-gradient(to right, #6f4e37, #8d6e63);
+    color: white;
+}
+
+.cta h2{
+    font-size: 32px;
+}
+
+.cta p{
+    font-size: 18px;
+    max-width: 700px;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(to right, #2d1b12, #4e342e);
+    color: white;
+}
+
+.footer h3{
+    font-size: 24px;
+}
+
+@media screen and (max-width: 768px){
+    .header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav{
+        flex-direction: column;
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-texto h2{
+        font-size: 30px;
+    }
+
+    .titulo{
+        font-size: 26px;
+    }
+
+    .cta h2{
+        font-size: 28px;
+    }
+}
